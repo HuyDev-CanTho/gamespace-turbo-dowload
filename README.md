@@ -62,7 +62,7 @@ Toàn bộ công cụ tích hợp sẵn và vận hành ngay trên thiết bị:
 
 ## 📥 Tải và cài đặt
 
-1. Truy cập trang tải chính thức: **[GameSpace Turbo Releases](https://github.com/HuyDev-CanTho/gamespace-turbo-download/releases/latest)**.
+1. Truy cập trang tải chính thức: **[GameSpace Turbo Releases](https://github.com/HuyDev-CanTho/gamespace-turbo-downnload/releases/latest)**.
 2. Ở phiên bản mới nhất, cuộn xuống mục **Assets** và bấm tải file **`.apk`**.
 3. Mở file **`.apk`** vừa tải trên điện thoại Android (7.0 trở lên), bật cho phép cài đặt từ nguồn không xác định (nếu máy hỏi) và cài đặt.
 
